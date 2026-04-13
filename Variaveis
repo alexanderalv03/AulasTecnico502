@@ -1,0 +1,33 @@
+public class Variaveis{
+
+    public static void main(String[] args) {
+        
+        String nome = "Alexander";
+        int idade = 31;
+        String country = "Forquilinhas";
+        
+
+
+        System.out.println("Meu nome é: " + nome + "\nMinha idade: "+ idade + "\nMoro no bairro: "+ country);
+
+        if(idade > 18){
+            System.out.println("Sou maior de idade");
+
+        }
+        else{
+            System.out.println("Nao sou maior de idade");
+
+        }
+
+
+
+
+
+
+
+
+
+    }
+
+
+}
